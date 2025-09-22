@@ -51,7 +51,7 @@ public class PostServiceImpl implements PostService {
     public Post updatePost(Integer id, Post postDetails) {
         Optional<Post> optionalPost = postRepo.findById(id);
         if (!optionalPost.isPresent()) {
-            throw new ResourceNotFoundException("Post Not Foound with id"+id);
+            throw new ResourceNotFoundException("Post Not Found with id"+id);
         }
 
         Post existingPost = optionalPost.get();
