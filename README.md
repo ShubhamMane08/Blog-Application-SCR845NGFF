@@ -21,13 +21,13 @@ A robust and secure backend API for a modern blog application, featuring complet
 
 -----
 
-## 🎯 About The Project
+## About The Project
 
 This project provides a complete RESTful API for a blog platform. It serves as the backend engine, handling all business logic, data persistence, and security. It allows users to register, create content, and interact with posts through comments. The primary goal is to deliver a scalable and secure API that can be consumed by any front-end client (e.g., a React, Angular, or Vue.js application).
 
 -----
 
-## 🚀 Key Features
+## Key Features
 
   * **Secure User Authentication**: End-to-end user authentication using JWT, including registration and login.
   * **Full Post Management**: Complete CRUD (Create, Read, Update, Delete) operations for blog posts.
@@ -37,7 +37,7 @@ This project provides a complete RESTful API for a blog platform. It serves as t
 
 -----
 
-## 🛠️ Built With
+## Built With
 
 This project leverages a modern and powerful Java technology stack:
 
@@ -51,7 +51,7 @@ This project leverages a modern and powerful Java technology stack:
 
 -----
 
-## 🏁 Getting Started
+## Getting Started
 
 Follow these steps to set up the project locally.
 
@@ -92,7 +92,7 @@ Make sure you have the following software installed on your machine:
 
 -----
 
-## 📖 API Reference
+## API Reference
 
 The API provides endpoints for authentication, posts, and comments.
 
@@ -140,7 +140,7 @@ The API provides endpoints for authentication, posts, and comments.
 
 -----
 
-## 📂 Project Structure
+## Project Structure
 
 The project follows the standard Maven directory structure, organized for scalability.
 
@@ -164,6 +164,6 @@ The project follows the standard Maven directory structure, organized for scalab
 
 -----
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
